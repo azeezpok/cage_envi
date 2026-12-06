@@ -141,9 +141,7 @@ The script generates analytical summaries and graphical outputs, including:
 ## Author
 
 **Dr. Abdul Azeez P.**  
-Scientist  
 ICAR-Central Marine Fisheries Research Institute (ICAR-CMFRI)  
-Field Laboratory, Kavaratti, Lakshadweep, India
 
 ## Citation
 
